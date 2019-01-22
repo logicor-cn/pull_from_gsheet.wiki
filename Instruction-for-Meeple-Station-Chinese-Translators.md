@@ -11,3 +11,5 @@ In the command line window, execute the following:
 ```
 
 Ask for the `api_key` in the discord channel.
+
+After the command line finish executing, you should see the translated text files in the same folder.
